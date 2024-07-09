@@ -37,5 +37,4 @@ Make sure admin can disable Ad Refresh from Ad Refresh Control setting
 
 ### **Expected Result:**
 
-Ads should not be refreshed in FE if you have disabled ads
----
+Ads should not be refreshed in FE if you have disabled ads.
