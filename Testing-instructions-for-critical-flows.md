@@ -13,7 +13,7 @@ Ensure the seamless installation and activation of the Ad Refresh Control plugin
 No activation errors or conflicts with other plugins should be displayed.
 
 ---
-### **Plugin Activation**
+### ** **
 
 
 
@@ -25,7 +25,7 @@ No activation errors or conflicts with other plugins should be displayed.
 
 
 ---
-### **Plugin Activation**
+### ** **
 
 
 
@@ -37,7 +37,7 @@ No activation errors or conflicts with other plugins should be displayed.
 
 
 ---
-### **Plugin Activation**
+### ** **
 
 
 
